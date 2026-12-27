@@ -264,22 +264,33 @@ These are the project's current settings, not universal optimal values.
 ## Application Screenshots
 
 ### Login Page
-<img width="959" height="536" alt="Admin Portal 1" src="https://github.com/user-attachments/assets/4c8501bb-8d79-4372-97e6-1037f5491a0a" />
 
-### Admin Dashboard
 <img width="959" height="535" alt="Login Portal" src="https://github.com/user-attachments/assets/06b9018b-f6ad-4b6f-b143-636b3621795f" />
 
-![Admin Dashboard](docs/screenshots/admin-dashboard.png)<img width="959" height="532" alt="Admin Portal 3" src="https://github.com/user-attachments/assets/cef20809-3a3f-4c90-84d3-557a194e8d29" />
 
-<img width="959" height="527" alt="Admin Portal 4" src="https://github.com/user-attachments/assets/83035ee3-6878-471c-86f7-e858a0ca9249" />
+### Admin Dashboard
+
+<img width="959" height="536" alt="Admin Portal 1" src="https://github.com/user-attachments/assets/4c8501bb-8d79-4372-97e6-1037f5491a0a" />
 
 <img width="959" height="536" alt="Admin Portal 2" src="https://github.com/user-attachments/assets/325021f8-9361-410d-b3b7-38865e6bc636" />
 
+<img width="959" height="532" alt="Admin Portal 3" src="https://github.com/user-attachments/assets/cef20809-3a3f-4c90-84d3-557a194e8d29" />
+
+<img width="959" height="527" alt="Admin Portal 4" src="https://github.com/user-attachments/assets/83035ee3-6878-471c-86f7-e858a0ca9249" />
 
 ### Student Learning Portal
-<img width="959" height="531" alt="Student Portal 5" src="https://github.com/user-attachments/assets/b0e93a44-e31d-475d-9e05-6d76ac60cb96" />
-<img width="958" height="531" alt="Student Portal 4" src="https://github.com/user-attachments/assets/e8759fff-1904-49fb-a6ff-5437509df0f0" />
-<img width="959" height="506" alt="Student Portal 3" src="https://github.com/user-attachments/assets/978770fc-12ff-4e1e-a517-fac02a4e9ec2" />
-<img width="959" height="533" alt="Student Portal 2" src="https://github.com/user-attachments/assets/e46e8d64-6da8-4e63-83a1-c21218dc6eb5" />
+
 <img width="959" height="535" alt="Student portal 1" src="https://github.com/user-attachments/assets/38ae4734-302e-46dd-be78-98a8ddfcebc9" />
+
+<img width="959" height="533" alt="Student Portal 2" src="https://github.com/user-attachments/assets/e46e8d64-6da8-4e63-83a1-c21218dc6eb5" />
+
+<img width="959" height="506" alt="Student Portal 3" src="https://github.com/user-attachments/assets/978770fc-12ff-4e1e-a517-fac02a4e9ec2" />
+
+<img width="958" height="531" alt="Student Portal 4" src="https://github.com/user-attachments/assets/e8759fff-1904-49fb-a6ff-5437509df0f0" />
+
+<img width="959" height="531" alt="Student Portal 5" src="https://github.com/user-attachments/assets/b0e93a44-e31d-475d-9e05-6d76ac60cb96" />
+
+
+
+
 
