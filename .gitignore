@@ -1,0 +1,101 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+frontend/.venv/
+
+# -----------------------------
+# Environment variables and secrets
+# Keep only example templates in Git
+# -----------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+.streamlit/secrets.toml
+**/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# -----------------------------
+# Local databases and vector stores
+# -----------------------------
+*.db
+*.sqlite
+*.sqlite3
+**/qdrant/
+**/qdrant_storage/
+**/.qdrant/
+
+# -----------------------------
+# Uploaded textbooks and extracted content
+# Do not publish textbooks or derived assets without permission
+# -----------------------------
+*.pdf
+backend/storage/documents/
+backend/storage/extracted_assets/
+backend/storage/uploads/
+backend/data/uploaded_pdfs/
+backend/data/extracted_assets/
+
+# -----------------------------
+# Logs, temporary files and caches
+# -----------------------------
+*.log
+logs/
+log/
+tmp/
+temp/
+.cache/
+.cache-*/
+.pytest_cache/
+.streamlit/cache/
+.ipynb_checkpoints/
+
+# Hugging Face / model caches
+.cache/huggingface/
+huggingface/
+sentence_transformers/
+
+# -----------------------------
+# OS / IDE
+# -----------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
